@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python-version
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+outputs/*.png
+outputs/*.jpg
+outputs/*.svg
+
+*.log
